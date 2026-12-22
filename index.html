@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>For Jericha</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%236d35a8'/><text x='32' y='44' font-family='system-ui,sans-serif' font-weight='800' font-size='34' text-anchor='middle' fill='%23fffafd'>J</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Mono:wght@400;500&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+
+  <main>
+    <header class="hero">
+      <div class="pill-tag">Birthday Edition · 22nd</div>
+      <h1 id="title"></h1>
+      <p id="intro" class="intro"></p>
+    </header>
+
+    <figure class="polaroid-wrap">
+      <div class="mini-polaroid left">
+        <img id="cover-left" alt="Memory 1">
+      </div>
+
+      <div class="tape" aria-hidden="true"></div>
+      <div class="polaroid">
+        <img id="cover" alt="Us">
+        <figcaption class="polaroid-caption">co-penguins · 16 months</figcaption>
+      </div>
+
+      <div class="mini-polaroid right">
+        <img id="cover-right" alt="Memory 2">
+      </div>
+    </figure>
+
+    <section class="bag-stage" aria-label="Jericha's birthday bag">
+      <div class="handle-wrap" aria-hidden="true">
+        <div class="handle"></div>
+        <div class="clasp left"></div>
+        <div class="clasp right"></div>
+      </div>
+
+      <div class="bag" id="bag">
+        <div class="bag-stitch" aria-hidden="true"></div>
+        <div class="bag-badge" id="bag-badge">5 memories inside</div>
+
+        <button class="open-btn" id="open" type="button">
+          <span class="open-btn-label">Open Jericha's bag</span>
+        </button>
+
+        <div class="items" id="items"></div>
+      </div>
+    </section>
+
+    <section class="tracker-card" aria-label="Progress tracker">
+      <div class="tracker-header">
+        <span class="tracker-title">Nail Tracker</span>
+        <span class="tracker-count" id="count">0 / 5</span>
+      </div>
+      <div class="nails" id="nails" aria-label="Items opened"></div>
+      <p id="hint" class="hint">Each item paints one nail.</p>
+    </section>
+  </main>
+
+  <dialog id="box" aria-modal="true">
+    <div id="body" class="dialog-body"></div>
+    <button class="close-btn" id="close" type="button">Back to the bag</button>
+  </dialog>
+
+  <script src="content.js"></script>
+</body>
+</html>
