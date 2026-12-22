@@ -629,6 +629,8 @@ dialog p {
   padding: 14px;
   margin-bottom: 14px;
   color: var(--ink);
+  text-align: justify;
+  hyphens: auto;
 }
 
 /* Receipt */
